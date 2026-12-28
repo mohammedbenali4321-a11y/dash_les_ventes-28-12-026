@@ -1,0 +1,17 @@
+Project Name:  dashbord des ventes 
+
+Author: Mohamed BEN ALI
+
+Institution: Cité des Métiers et des Compétences (CMC) Rabat-Salé-Kénitra(RSK)
+
+Field of Study (Filière): Digital & Artificial Intelligence (Digital et Intelligence Artificielle)
+
+Specialty (Spécialité): Artificial Intelligence & Data Analytics (Technicien Spécialisé - 2nd Year)
+
+Project Creation Date: December(12) 24, 2026, 9:53
+
+Publication Date: December(12) 28, 2026, 22:13
+
+Environment / Tools: Python 3.14, Visual Studio Code, Dash, HTML, Plotly, Pandas
+
+Professor: KHERiMICHE
