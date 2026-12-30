@@ -15,3 +15,5 @@ Publication Date: December(12) 28, 2026, 22:13
 Environment / Tools: Python 3.14, Visual Studio Code, Dash, HTML, Plotly, Pandas, Numpy
 
 Professor: KHERIMICHE
+
+Description:
