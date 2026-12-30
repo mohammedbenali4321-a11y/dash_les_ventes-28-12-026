@@ -16,4 +16,4 @@ Environment / Tools: Python 3.14, Visual Studio Code, Dash, HTML, Plotly, Pandas
 
 Professor: KHERIMICHE
 
-Description:
+Description:  Create a dashboard app that displays the necessary KPIs and the charts useful for our analysis.
